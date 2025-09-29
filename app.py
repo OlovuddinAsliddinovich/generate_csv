@@ -9,7 +9,7 @@ def generate_csv(path, num_rows=100000, num_cols=5):
         writer = csv.writer(f)
 
         # Yozamiz header
-        header = [f"col{i}" for i in range(1, num_cols+1)]
+        header = [f"Header{i}" for i in range(1, num_cols+1)]
 
         writer.writerow(header)
 
